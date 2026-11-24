@@ -31,9 +31,9 @@ const BAND_STOPS = ["#3a2e1e", "#534327", "#33251a"] as const;
 const frameSrc = (n: number) => `/images/envelope_opening/ezgif-frame-${String(n).padStart(3, "0")}.jpg`;
 
 /** Background music — YouTube video embedded invisibly, started after the envelope sequence ends. */
-const YT_VIDEO_ID = "08A31NkT-Og";
-const YT_EMBED_SRC = `https://www.youtube.com/embed/${YT_VIDEO_ID}?si=Kq0CeSZU4xLGANfC&enablejsapi=1&controls=0&disablekb=1&fs=0&loop=1&playlist=${YT_VIDEO_ID}&playsinline=1&rel=0`;
-const MUSIC_TITLE = "Dahil Sa Iyo — Piano Cover";
+const YT_VIDEO_ID = "ZQhZNqPowco";
+const YT_EMBED_SRC = `https://www.youtube.com/embed/${YT_VIDEO_ID}?si=Xm7TM9nBbA8ZEvr-&enablejsapi=1&controls=0&disablekb=1&fs=0&loop=1&playlist=${YT_VIDEO_ID}&playsinline=1&rel=0`;
+const MUSIC_TITLE = "Background Music";
 const MUSIC_FADE_MS = 3_000;
 const MUSIC_TARGET_VOLUME = 70;
 
