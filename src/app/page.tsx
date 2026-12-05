@@ -59,7 +59,6 @@ const timeline = [
 const dressTones = [
   { name: "Dusty blue", hex: "#A9BED6" },
   { name: "Soft yellow", hex: "#F6E3A6" },
-  { name: "Ivory", hex: "#FAF7F1" },
   { name: "Sage green", hex: "#B7C6B0" },
   { name: "Gold", hex: "#D4AF37" },
 ];
@@ -67,16 +66,19 @@ const dressTones = [
 const entourage = [
   {
     role: "Principal Sponsors",
-    names: ["Mr. Salvador F. Futol, Mrs. Brenda A. Davis"],
+    names: [
+      "Engr. Salvador F. Futol",
+      "Mrs. Brenda A. Davis"
+    ],
   },
   {
     role: "Secondary Sponsor",
     names: [
+      "Julian Cloud Baldelovar",
+      "Luna Cerise Saycon",
       "Mary Grace P. Delos Reyes",
       "Jeanette D. Abgao",
       "Noelyn D. Rico",
-      "Julian Cloud Baldelovar",
-      "Luna Cerise Saycon"
     ],
   },
 ];
