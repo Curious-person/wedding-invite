@@ -77,8 +77,16 @@ const entourage = [
       "Julian Cloud Baldelovar",
       "Luna Cerise Saycon",
       "Mary Grace P. Delos Reyes",
-      "Jeanette D. Abgao",
-      "Noelyn D. Rico",
+      "Jeanette P. Delos Reyes Abgao",
+      "Noelyn P. Delos Reyes Rico",
+      "Manolito P. Delos Reyes, Jr.",
+    ],
+  },
+  {
+    role: "Wedding Lunch Host",
+    font: "gold",
+    names: [
+      "Ar. Joel Vivero Rico"
     ],
   },
 ];
@@ -369,7 +377,7 @@ export default function Home() {
             <dl className="m-0 mt-[calc(40*var(--px))] flex flex-col gap-[calc(32*var(--px))]">
               {entourage.map((group) => (
                 <div data-gsap="item" key={group.role} className="flex flex-col items-center gap-[calc(6*var(--px))]">
-                  <dt className={title}>{group.role}</dt>
+                  <dt className={group.font === "gold" ? `${title} text-gold!` : title}>{group.role}</dt>
                   {group.names.map((line) => (
                     <dd key={line} className={`${bodyCaps} m-0`}>
                       {line}
